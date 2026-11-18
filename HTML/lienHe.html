@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên Hệ & Đóng Góp Tư Liệu | Giữ gìn làng nghề</title>
+
+  <!-- Thứ tự 4 dòng nhúng file CSS bắt buộc theo luật nhóm -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/lienHe.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER (BẢO VỆ NGUYÊN VẸN CẢ 5 TRANG) ==================== -->
+  <nav class="navbar-custom">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <a href="index.html" class="d-flex flex-column brand-title">
+          <span>GÌN GIỮ LÀNG NGHỀ TRUYỀN THỐNG</span>
+          <span class="brand-subtitle">Dự án trải nghiệm thực tế & Bảo tồn di sản văn hóa</span>
+        </a>
+        <div class="d-flex align-items-center gap-2">
+          <a href="index.html" class="nav-link-custom">Trang chủ</a>
+          <a href="tranhDongHo.html" class="nav-link-custom">Tranh Đông Hồ</a>
+          <a href="langLua.html" class="nav-link-custom">Lụa Vạn Phúc</a>
+          <a href="langSonDong.html" class="nav-link-custom">Gỗ Sơn Đồng</a>
+          <a href="lienHe.html" class="nav-link-custom active">Đóng góp & Liên hệ</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== BANNER ĐẦU TRANG LIÊN HỆ ==================== -->
+  <header class="banner-lien-he">
+    <div class="container">
+      <h1>ĐÓNG GÓP TƯ LIỆU & ĐĂNG KÝ TRẢI NGHIỆM</h1>
+      <p>
+        Hãy chung tay cùng nhóm nghiên cứu lưu giữ những giá trị văn hóa vô giá của các làng nghề truyền thống Việt Nam.
+      </p>
+    </div>
+  </header>
+
+  <!-- ==================== NỘI DUNG CHÍNH ==================== -->
+  <main class="container my-4">
+    <div class="row">
+
+      <!-- CỘT FORM GỬI Ý KIẾN / ĐÓNG GÓP TƯ LIỆU (7 CỘT) -->
+      <div class="col-md-7">
+        <div class="hop-form-lien-he">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 style="font-size: 20px; font-weight: bold; color: var(--craft-brown); margin: 0; text-transform: uppercase;">
+              Gửi Ý Kiến & Đóng Góp Tư Liệu
+            </h2>
+            <span class="badge-custom badge-primary">Tiếp nhận 24/7</span>
+          </div>
+
+          <p style="font-size: 14px; color: var(--craft-text-muted);" class="mb-4">
+            Bạn có thêm thông tin, ảnh chụp xưa hay câu chuyện về nghệ nhân 3 làng nghề trên? Vui lòng gửi cho ban biên tập:
+          </p>
+
+          <form id="formLienHe" onsubmit="return kiemTraLienHe()">
+            <div class="form-nhom-nhap">
+              <label for="hoTen">Họ và tên của bạn (*):</label>
+              <input type="text" id="hoTen" class="form-o-nhap" placeholder="Ví dụ: Nguyễn Văn A">
+            </div>
+
+            <div class="row">
+              <div class="col-md-6">
+                <div class="form-nhom-nhap">
+                  <label for="soDienThoai">Số điện thoại (*):</label>
+                  <input type="tel" id="soDienThoai" class="form-o-nhap" placeholder="Ví dụ: 0912345678">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-nhom-nhap">
+                  <label for="email">Địa chỉ Email (*):</label>
+                  <input type="email" id="email" class="form-o-nhap" placeholder="Ví dụ: email@domain.com">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-nhom-nhap">
+              <label for="chuDe">Làng nghề bạn muốn đóng góp:</label>
+              <select id="chuDe" class="form-o-nhap">
+                <option value="Đông Hồ">Tranh dân gian Đông Hồ (Bắc Ninh)</option>
+                <option value="Vạn Phúc">Làng lụa Vạn Phúc (Hà Đông)</option>
+                <option value="Sơn Đồng">Làng tạc tượng gỗ Sơn Đồng (Hoài Đức)</option>
+                <option value="Khác">Đóng góp ý kiến chung cho dự án</option>
+              </select>
+            </div>
+
+            <div class="form-nhom-nhap">
+              <label for="noiDung">Nội dung đóng góp / Tư liệu cung cấp (*):</label>
+              <textarea id="noiDung" class="form-o-nhap" rows="5" placeholder="Mô tả ý kiến hoặc đường dẫn chia sẻ hình ảnh/video của bạn..."></textarea>
+            </div>
+
+            <div class="d-flex justify-content-end gap-2">
+              <button type="reset" class="btn-custom btn-custom-warning">
+                <i class="bi bi-arrow-counterclockwise"></i> Nhập lại
+              </button>
+              <button type="submit" class="btn-custom btn-custom-primary">
+                <i class="bi bi-send-fill"></i> Gửi thông tin
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- CỘT THÔNG TIN LIÊN HỆ & FORM TOUR (5 CỘT) -->
+      <div class="col-md-5">
+
+        <!-- HỘP ĐĂNG KÝ ĐI TRẢI NGHIỆM THỰC TẾ -->
+        <div class="hop-form-lien-he">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 style="font-size: 18px; font-weight: bold; color: var(--craft-brown); margin: 0; text-transform: uppercase;">
+              Đăng Ký Tour Trải Nghiệm
+            </h2>
+            <span class="badge-custom badge-warning">Miễn phí tham gia</span>
+          </div>
+          <p style="font-size: 13px; color: var(--craft-text-muted);" class="mb-3">
+            Cùng nhóm sinh viên đồng hành trong các đợt thực địa tiếp theo tại các xưởng nghề:
+          </p>
+
+          <form id="formDangKyTour" onsubmit="return kiemTraDangKyTour()">
+            <div class="form-nhom-nhap">
+              <label for="tourHoTen">Họ và tên trưởng đoàn (*):</label>
+              <input type="text" id="tourHoTen" class="form-o-nhap" placeholder="Nhập tên người đăng ký">
+            </div>
+
+            <div class="form-nhom-nhap">
+              <label for="tourSdt">Số điện thoại liên hệ (*):</label>
+              <input type="tel" id="tourSdt" class="form-o-nhap" placeholder="Nhập số điện thoại">
+            </div>
+
+            <div class="form-nhom-nhap">
+              <label for="tourLangNghe">Chọn điểm đến trải nghiệm (*):</label>
+              <select id="tourLangNghe" class="form-o-nhap">
+                <option value="">-- Chọn làng nghề --</option>
+                <option value="Tranh Đông Hồ">Tranh dân gian Đông Hồ (Bắc Ninh)</option>
+                <option value="Lụa Vạn Phúc">Làng lụa Vạn Phúc (Hà Đông)</option>
+                <option value="Gỗ Sơn Đồng">Làng tạc tượng gỗ Sơn Đồng (Hoài Đức)</option>
+              </select>
+            </div>
+
+            <div class="form-nhom-nhap">
+              <label for="tourSoNguoi">Số lượng người tham gia (*):</label>
+              <input type="number" id="tourSoNguoi" class="form-o-nhap" min="1" max="20" value="1">
+            </div>
+
+            <button type="submit" class="btn-custom btn-custom-warning w-100">
+              <i class="bi bi-person-check-fill"></i> Xác nhận đăng ký tour
+            </button>
+          </form>
+        </div>
+
+        <!-- HỘP THÔNG TIN BAN QUẢN DỰ ÁN -->
+        <div class="hop-thong-tin-nhom">
+          <h4><i class="bi bi-geo-alt-fill"></i> Thông Tin Ban Dự Án</h4>
+          <ul class="danh-sach-lien-lac">
+            <li><i class="bi bi-compass"></i> <strong>Đơn vị:</strong> Nhóm Nghiên cứu & Gìn giữ Làng nghề Truyền thống</li>
+            <li><i class="bi bi-geo-fill"></i> <strong>Địa chỉ:</strong> Khu vực các làng nghề Hà Nội & Bắc Ninh</li>
+            <li><i class="bi bi-telephone-fill"></i> <strong>Hotline hỗ trợ:</strong> 0912.345.678</li>
+            <li><i class="bi bi-envelope-fill"></i> <strong>Email tiếp nhận:</strong> langnghevietnam@domain.edu.vn</li>
+            <li><i class="bi bi-clock-fill"></i> <strong>Thời gian hoạt động:</strong> Thứ 2 - Thứ 7 (8h00 - 17h30)</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER (BẢO VỆ NGUYÊN VẸN CẢ 5 TRANG) ==================== -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-5">
+          <h5>Dự án Bảo tồn Làng nghề</h5>
+          <p>
+            Trang thông tin ghi nhận chuyến đi trải nghiệm thực tế tại 3 làng nghề truyền thống Bắc Bộ: 
+            Tranh Đông Hồ (Bắc Ninh), Lụa Vạn Phúc (Hà Đông) và Gỗ mỹ nghệ Sơn Đồng (Hoài Đức).
+          </p>
+          <p>Mục tiêu: Lưu giữ tư liệu bài viết, hình ảnh xưởng nghề và video phỏng vấn các nghệ nhân tâm huyết.</p>
+        </div>
+        <div class="col-md-3">
+          <h5>Danh mục làng nghề</h5>
+          <ul>
+            <li><a href="tranhDongHo.html"><i class="bi bi-chevron-right"></i> Tranh dân gian Đông Hồ</a></li>
+            <li><a href="langLua.html"><i class="bi bi-chevron-right"></i> Làng lụa Vạn Phúc</a></li>
+            <li><a href="langSonDong.html"><i class="bi bi-chevron-right"></i> Làng tạc tượng gỗ Sơn Đồng</a></li>
+            <li><a href="lienHe.html"><i class="bi bi-chevron-right"></i> Đóng góp tư liệu & Ý kiến</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Nhóm sinh viên thực hiện</h5>
+          <p><i class="bi bi-geo-alt-fill"></i> Dự án gìn giữ di sản văn hóa Việt Nam</p>
+          <p><i class="bi bi-person-fill"></i> Thành viên thiết kế web: Đảm nhiệm lập trình giao diện</p>
+          <p><i class="bi bi-people-fill"></i> Thành viên thực địa: Khảo sát, phỏng vấn nghệ nhân & chụp ảnh</p>
+          <p><i class="bi bi-envelope-fill"></i> Email: langnghevietnam@domain.edu.vn</p>
+        </div>
+      </div>
+      <div class="copyright-text">
+        © 2026 Nhóm Nghiên cứu & Gìn giữ Làng nghề Truyền thống. Mọi quyền được bảo lưu.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap và Script dùng chung của nhóm -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../JS/script.js"></script>
+</body>
+</html>

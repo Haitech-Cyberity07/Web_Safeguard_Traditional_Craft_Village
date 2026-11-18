@@ -1,0 +1,219 @@
+/* ============================================================
+   FILE CSS DÙNG CHUNG CHO TOÀN BỘ WEBSITE
+   Dự án: Giữ gìn và Phát huy Giá trị Làng nghề Truyền thống
+   Thiết kế: Flat Design (Giao diện phẳng, không transition, không box-shadow)
+   Bảng màu: Hệ màu Làng nghề Di sản Truyền thống Việt Nam
+============================================================ */
+
+:root {
+  /* Bộ biến màu chuyên biệt cho chủ đề Gìn giữ Làng nghề Truyền thống */
+  --craft-red: #8b2500;         /* Đỏ chu sa / màu sỏi son tranh Đông Hồ */
+  --craft-red-dark: #671900;    /* Đỏ thẫm cổ truyền */
+  --craft-gold: #c68a2c;        /* Vàng thếp Sơn Đồng / vàng tơ tằm Vạn Phúc */
+  --craft-gold-dark: #a26e1e;   /* Vàng đất nung đậm */
+  --craft-brown: #4a2e1b;       /* Nâu trầm gỗ mít cổ kính */
+  --craft-brown-dark: #2c1a0e;  /* Nâu sẫm mái đình làng */
+  --craft-bg-light: #f9f6f0;    /* Màu ngà nền giấy dó / lụa tơ tằm mộc */
+  --craft-white: #ffffff;       /* Màu trắng tinh khiết */
+  --craft-border: #d8cebe;      /* Viền màu be mộc */
+  --craft-text-dark: #2b2118;   /* Màu chữ nâu đen ấm áp, dễ đọc */
+  --craft-text-muted: #6c5d50;  /* Màu chữ phụ trầm */
+  --craft-success: #2e6b4a;     /* Màu xanh chàm tự nhiên */
+  --craft-danger: #a32d2d;      /* Màu đỏ cảnh báo */
+}
+
+/* Cài đặt cơ bản cho toàn trang */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--craft-bg-light);
+  color: var(--craft-text-dark);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   BỘ NÚT CHUNG (BTN-CUSTOM)
+   Quy tắc: Flat, không box-shadow, không transition
+============================================================ */
+.btn-custom {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 4px;
+  border: 1px solid transparent;
+}
+
+.btn-custom-primary {
+  background-color: var(--craft-red);
+  color: var(--craft-white);
+  border-color: var(--craft-red-dark);
+}
+
+.btn-custom-primary:hover {
+  background-color: var(--craft-red-dark);
+  color: var(--craft-white);
+}
+
+.btn-custom-warning {
+  background-color: var(--craft-gold);
+  color: var(--craft-white);
+  border-color: var(--craft-gold-dark);
+}
+
+.btn-custom-warning:hover {
+  background-color: var(--craft-gold-dark);
+  color: var(--craft-white);
+}
+
+/* ============================================================
+   BỘ NHÃN TRẠNG THÁI CHUNG (BADGE-CUSTOM)
+============================================================ */
+.badge-custom {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-success {
+  background-color: var(--craft-success);
+  color: var(--craft-white);
+}
+
+.badge-warning {
+  background-color: var(--craft-gold);
+  color: var(--craft-white);
+}
+
+.badge-danger {
+  background-color: var(--craft-danger);
+  color: var(--craft-white);
+}
+
+.badge-primary {
+  background-color: var(--craft-red);
+  color: var(--craft-white);
+}
+
+/* ============================================================
+   HEADER VÀ NAVBAR DÙNG CHUNG (CỐ ĐỊNH CẢ 5 TRANG)
+============================================================ */
+.navbar-custom {
+  background-color: var(--craft-brown);
+  border-bottom: 3px solid var(--craft-gold);
+  padding: 14px 0;
+}
+
+.navbar-custom .brand-title {
+  color: var(--craft-white);
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.navbar-custom .brand-subtitle {
+  color: var(--craft-gold);
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.navbar-custom .nav-link-custom {
+  color: var(--craft-white);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 3px;
+}
+
+.navbar-custom .nav-link-custom:hover,
+.navbar-custom .nav-link-custom.active {
+  background-color: var(--craft-brown-dark);
+  color: var(--craft-gold);
+}
+
+/* ============================================================
+   FOOTER DÙNG CHUNG (CỐ ĐỊNH CẢ 5 TRANG)
+============================================================ */
+.footer-custom {
+  background-color: var(--craft-brown-dark);
+  color: var(--craft-white);
+  border-top: 4px solid var(--craft-gold);
+  padding: 35px 0 15px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.footer-custom h5 {
+  color: var(--craft-gold);
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--craft-gold);
+  padding-bottom: 5px;
+  display: inline-block;
+}
+
+.footer-custom p,
+.footer-custom ul {
+  margin: 0 0 10px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-custom ul li {
+  margin-bottom: 6px;
+}
+
+.footer-custom a {
+  color: var(--craft-white);
+  text-decoration: none;
+}
+
+.footer-custom a:hover {
+  color: var(--craft-gold);
+}
+
+.footer-custom .copyright-text {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 20px;
+  padding-top: 12px;
+  text-align: center;
+  font-size: 12px;
+  color: #c7bcae;
+}
+
+/* ============================================================
+   KHUNG CHỨA TƯ LIỆU DỰ PHÒNG (PLACEHOLDER)
+   Dành cho thời gian chờ nhóm đi thực địa mang bài, ảnh, video về
+============================================================ */
+.media-placeholder-box {
+  background-color: #f1ebd8;
+  border: 2px dashed #b9a894;
+  color: var(--craft-text-muted);
+  padding: 30px 15px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.media-placeholder-box i {
+  font-size: 36px;
+  color: var(--craft-red);
+  margin-bottom: 10px;
+  display: block;
+}

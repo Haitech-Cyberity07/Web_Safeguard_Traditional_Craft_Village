@@ -1,0 +1,99 @@
+/* ============================================================
+   FILE CSS RIÊNG DÀNH CHO TRANG LIÊN HỆ & ĐÓNG GÓP (lienHe.html)
+   Chủ đề: Gìn giữ Làng nghề Truyền thống Việt Nam
+   Tuân thủ nghiêm ngặt:
+   - Dùng biến màu di sản: var(--craft-red), var(--craft-gold), var(--craft-brown),...
+   - Flat design: Không transition, không box-shadow
+   - Không can thiệp CSS chung, không đè --bs-*, không dùng !important
+============================================================ */
+
+.banner-lien-he {
+  background-color: var(--craft-brown);
+  color: var(--craft-white);
+  border-bottom: 4px solid var(--craft-gold);
+  padding: 40px 0;
+  text-align: center;
+}
+
+.banner-lien-he h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--craft-gold);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.banner-lien-he p {
+  color: #f7edd8;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hop-form-lien-he {
+  background-color: var(--craft-white);
+  border: 1px solid var(--craft-border);
+  border-top: 4px solid var(--craft-red);
+  padding: 25px;
+  border-radius: 4px;
+  margin-bottom: 30px;
+}
+
+.form-nhom-nhap {
+  margin-bottom: 16px;
+}
+
+.form-nhom-nhap label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--craft-brown);
+  margin-bottom: 6px;
+}
+
+.form-o-nhap {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid var(--craft-border);
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: var(--craft-text-dark);
+  outline: none;
+}
+
+.form-o-nhap:focus {
+  border-color: var(--craft-red);
+}
+
+.hop-thong-tin-nhom {
+  background-color: var(--craft-white);
+  border: 1px solid var(--craft-border);
+  border-left: 4px solid var(--craft-gold);
+  padding: 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.hop-thong-tin-nhom h4 {
+  font-size: 17px;
+  font-weight: bold;
+  color: var(--craft-brown);
+  margin-bottom: 12px;
+}
+
+.danh-sach-lien-lac {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+
+.danh-sach-lien-lac li {
+  margin-bottom: 10px;
+}
+
+.danh-sach-lien-lac i {
+  color: var(--craft-red);
+  margin-right: 8px;
+  font-size: 16px;
+}
