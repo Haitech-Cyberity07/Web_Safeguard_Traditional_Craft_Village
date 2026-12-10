@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
@@ -16,12 +16,10 @@
   <!-- ==================== HEADER (BẢO VỆ NGUYÊN VẸN CẢ 5 TRANG) ==================== -->
   <nav class="navbar-custom">
     <div class="container">
-      <div class="d-flex justify-content-between align-items-center">
-        <a href="index.html" class="d-flex flex-column brand-title">
+      <div class="d-flex justify-content-between align-items-center nav-header-wrap"><div class="d-flex align-items-center"><button type="button" class="btn-menu-mobile" onclick="batTatMenuMobile()" aria-label="Mở menu"><i class="bi bi-list"></i></button><a href="index.html" class="d-flex flex-column brand-title">
           <span>GÌN GIỮ LÀNG NGHỀ TRUYỀN THỐNG</span>
           <span class="brand-subtitle">Dự án trải nghiệm thực tế & Bảo tồn di sản văn hóa</span>
-        </a>
-        <div class="d-flex align-items-center gap-2">
+        </a></div><div class="nav-menu-list" id="menuChinh">
           <a href="index.html" class="nav-link-custom">Trang chủ</a>
           <a href="tranhDongHo.html" class="nav-link-custom">Tranh Đông Hồ</a>
           <a href="langLua.html" class="nav-link-custom active">Lụa Vạn Phúc</a>
@@ -165,6 +163,23 @@
               </div>
             </div>
           </div>
+
+          <!-- VIDEO TRẢI NGHIỆM LÀNG LỤA VẠN PHÚC -->
+          <div class="hop-video-phong-van mt-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <strong style="color: var(--craft-brown);"><i class="bi bi-camera-video-fill"></i> Video trải nghiệm thực tế tại Làng Lụa Vạn Phúc</strong>
+              <span class="badge-custom badge-success">Video thực tế</span>
+            </div>
+            <div class="video-player-container">
+              <video controls preload="metadata">
+                <source src="../Images and Video/van-phuc/lụa vạn phúc.mov">
+                Trình duyệt của bạn không hỗ trợ phát trực tiếp video này.
+              </video>
+            </div>
+            <div class="thong-tin-video">
+              Ghi hình thực tế không gian phố lụa, khung cửi dệt truyền thống và trải nghiệm của nhóm tại Vạn Phúc (Video: Nhóm dự án).
+            </div>
+          </div>
         </section>
 
         <!-- PHẦN 4: GIÁ TRỊ VĂN HÓA & THỜI ĐẠI MỚI -->
@@ -273,7 +288,7 @@
           <h5>Dự án Bảo tồn Làng nghề</h5>
           <p>
             Trang thông tin ghi nhận chuyến đi trải nghiệm thực tế tại 3 làng nghề truyền thống Bắc Bộ: 
-            Tranh Đông Hồ (Bắc Ninh), Lụa Vạn Phúc (Hà Đông) và Gỗ mỹ nghệ Sơn Đồng (Hà Nội).
+            Tranh Đông Hồ (Bắc Ninh), Lụa Vạn Phúc (Hà Đông) và Mỹ Nghệ Sơn Đồng (Hà Nội).
           </p>
           <p>Mục tiêu: Lưu giữ tư liệu bài viết, hình ảnh xưởng nghề và video phỏng vấn các nghệ nhân tâm huyết.</p>
         </div>
@@ -282,20 +297,20 @@
           <ul>
             <li><a href="tranhDongHo.html"><i class="bi bi-chevron-right"></i> Tranh dân gian Đông Hồ</a></li>
             <li><a href="langLua.html"><i class="bi bi-chevron-right"></i> Làng lụa Vạn Phúc</a></li>
-            <li><a href="langSonDong.html"><i class="bi bi-chevron-right"></i> Làng nghề gỗ Sơn Đồng</a></li>
+            <li><a href="langSonDong.html"><i class="bi bi-chevron-right"></i> Làng nghề Mỹ Nghệ Sơn Đồng</a></li>
             <li><a href="lienHe.html"><i class="bi bi-chevron-right"></i> Đóng góp tư liệu & Ý kiến</a></li>
           </ul>
         </div>
         <div class="col-md-4">
           <h5>Nhóm sinh viên thực hiện</h5>
-          <p><i class="bi bi-geo-alt-fill"></i> Trường Đại học Công nghiệp Hà Nội (HaUI)</p>
+          <p><i class="bi bi-geo-alt-fill"></i> Trường Ngoại ngữ - Du lịch, Đại học Công nghiệp Hà Nội (HaUI)</p>
           <p><i class="bi bi-person-fill"></i> Thành viên thiết kế web: Đảm nhiệm lập trình giao diện</p>
-          <p><i class="bi bi-people-fill"></i> Thành viên thực địa: Khảo sát, phỏng vấn nghệ nhân & chụp ảnh</p>
+          <p><i class="bi bi-people-fill"></i> Thành viên thực địa: Tìm hiểu - Khảo sát - Phỏng vấn nghệ nhân & Chụp ảnh</p>
           <p><i class="bi bi-envelope-fill"></i> Email: langnghevietnam@domain.edu.vn</p>
         </div>
       </div>
       <div class="copyright-text">
-        © 2026 Nhóm Sinh viên Đại học Công nghiệp Hà Nội – Dự án Gìn giữ Làng nghề Truyền thống.
+        © 2026 Nhóm Sinh viên Trường Ngoại ngữ - Du lịch, Đại học Công nghiệp Hà Nội – Dự án Gìn giữ Làng nghề Truyền thống.
       </div>
     </div>
   </footer>

@@ -114,6 +114,9 @@ body {
   background-color: var(--craft-brown);
   border-bottom: 3px solid var(--craft-gold);
   padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 .navbar-custom .brand-title {
@@ -143,6 +146,59 @@ body {
 .navbar-custom .nav-link-custom.active {
   background-color: var(--craft-brown-dark);
   color: var(--craft-gold);
+}
+
+/* Nút 3 gạch ngang (Hamburger) cho thiết bị nhỏ */
+.btn-menu-mobile {
+  display: none;
+  background-color: var(--craft-brown-dark);
+  color: var(--craft-gold);
+  border: 1px solid var(--craft-gold);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nav-menu-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 991px) {
+  .navbar-custom .nav-header-wrap {
+    flex-wrap: wrap;
+  }
+
+  .btn-menu-mobile {
+    display: inline-block;
+    margin-right: 12px;
+  }
+
+  .nav-menu-list {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .nav-menu-list.hien-thi {
+    display: flex;
+  }
+
+  .navbar-custom .nav-link-custom {
+    width: 100%;
+    padding: 8px 12px;
+  }
+
+  .navbar-custom .brand-title {
+    font-size: 15px;
+  }
 }
 
 /* ============================================================

@@ -9,6 +9,14 @@
    6. Tên hàm tiếng Việt không dấu dạng camelCase
 ============================================================ */
 
+// Hàm bật/tắt menu 3 gạch ngang trên thiết bị nhỏ (mobile/tablet)
+function batTatMenuMobile() {
+  const menu = document.getElementById("menuChinh");
+  if (menu) {
+    menu.classList.toggle("hien-thi");
+  }
+}
+
 // Hàm thông báo dành cho các chức năng / tư liệu đang chờ đi thực tế
 function thongBaoDangCapNhat(tenLang) {
   alert("Dữ liệu thực tế của " + tenLang + " (văn bản khảo sát, bộ ảnh xưởng nghề, video phỏng vấn nghệ nhân) đang được nhóm đi thực địa thu thập và sẽ cập nhật sớm nhất!");

@@ -194,3 +194,33 @@
 .bang-ke-hoach tr:nth-child(even) {
   background-color: var(--craft-bg-light);
 }
+
+/* Responsive cho thiết bị nhỏ (điện thoại, máy tính bảng) */
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 32px 0;
+  }
+
+  .hero-banner h1 {
+    font-size: 22px;
+  }
+
+  .hero-banner p {
+    font-size: 14px;
+  }
+
+  .section-block {
+    padding: 16px;
+    margin-top: 20px;
+  }
+
+  .section-title {
+    font-size: 18px;
+  }
+
+  .bang-ke-hoach {
+    display: block;
+    overflow-x: auto;
+    table-layout: auto;
+  }
+}
